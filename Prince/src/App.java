@@ -54,23 +54,23 @@ public class App {
         if (hsup > 0) {
             System.out.println("----------CALCUL DE LA PRIME----------");
             if (hsup <= 4) {
-                System.out.println("On applique le premier cas");
+                // System.out.println("On applique le premier cas");
                 switch (fonction) {
                     case 1:
-                        prime = tauxreg + (tauxreg * 0.1 * hsup);
+                        prime = (tauxreg + (tauxreg * 0.1))*hsup;
                         break;
                     case 2:
                         if (categorie == 1) {
-                            prime = tauxreg + (tauxreg * 0.05 * hsup);
+                            prime = (tauxreg + (tauxreg * 0.05))* hsup;
                         } else {
-                            prime = tauxreg + (tauxreg * 0.08 * hsup);
+                            prime = (tauxreg + (tauxreg * 0.08))* hsup;
                         }
                         break;
                     default:
                         break;
                 }
             } else {
-                System.out.println("On applique le 2e cas");
+                //System.out.println("On applique le 2e cas");
                 int hrest = hsup - 4;
                 double prime1 = 0;
                 double prime2 = 0;
@@ -78,13 +78,13 @@ public class App {
                 // la prime des 4 premières heures
                 switch (fonction) {
                     case 1:
-                        prime1 = tauxreg + (tauxreg * 0.1 * 4);
+                        prime1 = (tauxreg + (tauxreg * 0.1))*4;
                         break;
                     case 2:
                         if (categorie == 1) {
-                            prime1 = tauxreg + (tauxreg * 0.05 * 4);
+                            prime1 = (tauxreg + (tauxreg * 0.05))*4;
                         } else {
-                            prime1 = tauxreg + (tauxreg * 0.08 * 4);
+                            prime1 = (tauxreg + (tauxreg * 0.08))*4;
                         }
                         break;
                     default:
@@ -94,10 +94,10 @@ public class App {
                 // la prime des heures qui restent quand on enleve les 4 premières
                 switch (fonction) {
                     case 1:
-                        prime2 = tauxreg + (tauxreg * 0.1 * hrest);
+                        prime2 = (tauxreg + (tauxreg * 0.1))*hrest;
                         break;
                     case 2:
-                        prime2 = tauxreg + (tauxreg * 0.05 * hrest);
+                        prime2 = (tauxreg + (tauxreg * 0.05))*hrest;
                         break;
                     default:
                         break;
