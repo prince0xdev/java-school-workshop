@@ -38,8 +38,8 @@ public class Tableau2 {
                 somme += notes[i][j];
                 moyenne = somme / nbNotes;
 
-                System.out.println(" Nom :" + noms[i]);
-                System.out.println(" Moyenne :" + moyenne);
+                System.out.println(" Nom :" + noms[i] + "-------- " + moyenne);
+                //System.out.println(" Moyenne :" + moyenne);
 
                 ;
             }
